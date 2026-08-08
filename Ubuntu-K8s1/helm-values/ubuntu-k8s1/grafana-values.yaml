@@ -37,16 +37,24 @@ admin:
   userKey: admin-user
   passwordKey: admin-password
 
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 200m
+    memory: 512Mi
+
 sidecar:
   dashboards:
     enabled: true
   resources:
-    limits:
-      cpu: 100m
-      memory: 100Mi
     requests:
       cpu: 50m
       memory: 50Mi
+    limits:
+      cpu: 100m
+      memory: 100Mi
 
 command:
 - "sh"
