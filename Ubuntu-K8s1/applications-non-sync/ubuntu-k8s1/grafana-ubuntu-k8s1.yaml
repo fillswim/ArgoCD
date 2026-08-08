@@ -22,7 +22,7 @@ spec:
     # - repoURL: "https://grafana.github.io/helm-charts"                       # Репозиторий с Helm чартом
     - repoURL: "https://nexus.fillswim.local:8443/repository/helm-hosted/"   # Репозиторий с Helm чартом
       chart: grafana                                                         # Наименование Helm чарта
-      targetRevision: 9.3.0                                                  # Версия Helm чарта
+      targetRevision: 12.10.4                                                  # Версия Helm чарта
       helm:
         releaseName: grafana                                                 # Название релиза
         valueFiles:
