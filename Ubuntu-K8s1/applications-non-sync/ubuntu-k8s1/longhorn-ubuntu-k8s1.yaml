@@ -21,7 +21,7 @@ spec:
     # - repoURL: "https://charts.longhorn.io/"                                # Репозиторий с Helm чартом
     - repoURL: "https://nexus.fillswim.local:8443/repository/helm-hosted/"  # Репозиторий с Helm чартом
       chart: longhorn                                                       # Наименование Helm чарта
-      targetRevision: v1.12.0                                               # Версия Helm чарта
+      targetRevision: v1.12.1                                               # Версия Helm чарта
       helm:
         releaseName: longhorn                                               # Название релиза
 
