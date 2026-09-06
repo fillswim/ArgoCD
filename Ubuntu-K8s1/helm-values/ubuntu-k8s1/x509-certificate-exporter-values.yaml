@@ -48,10 +48,10 @@ hostPathsExporter:
         - /etc/kubernetes/pki/ca.crt
         - /var/lib/kubelet/pki/kubelet-client-current.pem
 
-prometheusServiceMonitor:
-  extraLabels:
-    release: kube-prometheus-stack   # ← подставь имя своего релиза
+# prometheusServiceMonitor:
+#   extraLabels:
+#     release: kube-prometheus-stack
 
-prometheusRules:
-  extraLabels:
-    release: kube-prometheus-stack
+# prometheusRules:
+#   extraLabels:
+#     release: kube-prometheus-stack
