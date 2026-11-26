@@ -56,9 +56,9 @@ sidecar:
       cpu: 100m
       memory: 100Mi
 
-command:
-- "sh"
-- "-c"
-- |
-  grafana cli admin reset-admin-password $GF_SECURITY_ADMIN_PASSWORD && \
-  /run.sh
+# command:
+# - "sh"
+# - "-c"
+# - |
+#   grafana cli admin reset-admin-password $GF_SECURITY_ADMIN_PASSWORD && \
+#   /run.sh
